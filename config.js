@@ -40,7 +40,8 @@ const CONFIG = {
   //   legende: "La haie est enfin taillée !"  (facultatif, sous la photo)
   dejaUtilises: [
     { uid: "mvur8ac84bwd", bon: "jardin", date: "2026-10-30", message: "Avant les grands froids, ça serait bien que tu puisses nous tailler un petit 20 m de haie ( un flanc et le dessus) et éventuellement porter des sacs à la déchetterie. Jour à choisir en fonction de tes cours (et des prévisisons météo).\nOn en discute quand tu veux. Bisous", prevu: "2026-11-02", photo: "photos/photo-jardin1.jpeg"},
-    { uid: "mxh7zt4ui79t", bon: "brico", date: "2026-12-10", message: "On a besoin de changer les piles de la sirène mais elle est un peu trop haute pour nosu dans l'escalier... HELP !", prevu: "2026-12-10" }
+    { uid: "mxh7zt4ui79t", bon: "brico", date: "2026-12-10", message: "On a besoin de changer les piles de la sirène mais elle est un peu trop haute pour nosu dans l'escalier... HELP !", prevu: "2026-12-10", photo: "photos/photo-brico1.jpeg" },
+    { uid: "mxh82n42iszx", bon: "decheterie", date: "2026-12-10", message: "En rentrant du Croisé Laroche ce midi, on pourrait faire un petit tour par la déchèterie, si tu veux bien", prevu: "2026-12-10", photo: "photos/photo-dechet1.jpeg" }
     // { uid: "lz8k2a9f", bon: "jardin", date: "2026-10-20", message: "Plutôt un samedi matin", prevu: "2026-10-25", photo: "photos/jardin.jpg" },
   ],
 };
